@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "Futuristic smart-home AI voice assistant with wake word detection, Gemini Live bidirectional audio, geodesic holographic visualizer, and non-blocking Raspberry Pi IoT & OpenClaw tool orchestration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
